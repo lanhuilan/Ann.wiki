@@ -2,7 +2,7 @@ Welcome to the Ann wiki!
 # 目录
 1. 基本概念
    * [GIT](https://github.com/lanhuilan/Ann/wiki/GIT)
-   * [MAVEN](https://github.com/lanhuilan/Ann/wiki/GIT)
+   * [MAVEN](https://github.com/lanhuilan/Ann/wiki/MAVEN)
 2. 参考资料
    * [GIT入门教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
    * [IDEA下载安装](http://blog.csdn.net/my_jack/article/details/69248495)
