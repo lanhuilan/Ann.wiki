@@ -1,6 +1,6 @@
 Welcome to the Ann wiki!
 # 目录
-1. [概念]
+1. 基础了解
    * [GIT](https://github.com/lanhuilan/Ann/wiki/GIT)
    * [MAVEN](https://github.com/lanhuilan/Ann/wiki/GIT)
 2. [参考资料](https://github.com/lanhuilan/Ann/wiki/%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99)
