@@ -7,6 +7,7 @@ Welcome to the Ann wiki!
    * [GIT入门教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
    * [IDEA下载安装](http://blog.csdn.net/my_jack/article/details/69248495)
    * [MAVEN入门教程](http://blog.csdn.net/column/details/maven-it.html)
+   * [Spring教程](http://wiki.jikexueyuan.com/project/spring/)
 3. [趣味阅读](https://github.com/lanhuilan/Ann/wiki/%E8%B6%A3%E5%91%B3%E9%98%85%E8%AF%BB)
 4. [新名词](https://github.com/lanhuilan/Ann/wiki/%E6%96%B0%E5%90%8D%E8%AF%8D)
 
